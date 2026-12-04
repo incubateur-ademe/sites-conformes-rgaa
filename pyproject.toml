@@ -1,6 +1,6 @@
 [project]
 name = "sites-conformes-rgaa"
-version = "0.1.0"
+version = "0.2.0"
 description = "RGAA accessibility helpers for sites-conformes: hide decorative emoji from screen readers and run the RGAA rules in the Wagtail content checker."
 readme = "README.md"
 license = "MIT"
